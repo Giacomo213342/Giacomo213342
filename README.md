@@ -11,19 +11,19 @@ I'm very bad at designing frontends for what I develop, even though I like devel
 
 ## Tech stack
 
-- Languages :: Java, Python, Bash, C++.
-- Backend :: Java and Node.js.
+- Languages :: Java, JavaScript, Python, Bash, C++, C#.
 - Databases :: SQL (MySQL, SQLite) and NoSQL (MongoDB, Redis).
-- Systems :: Linux, Android, QNX.
-- Areas :: Reverse Engineering, Minecraft Plugin Development, Self-Hosting, API Integration.
+- Areas :: RE, Minecraft plugin development, Self-hosting, API integration.
 
 ## Software I'm familiar with
 
 - Billing software :: BoxBilling, WHMCS, Blesta.
-- Minecraft server software :: Spigot, Bukkit, Paper, Folia, etc.
-- Server management panels :: Pterodactyl, Pufferfish.
-- Java development tools :: Maven, Gradle.
+- Hosting software :: cPanel, Plesk.
+- Minecraft server software :: Spigot, Bukkit, Paper, Folia, BungeeCord, Velocity, etc.
+- Game servers management panels :: Pterodactyl, Pufferfish.
+- Java development tools :: Maven, Gradle, GraalVM.
 - Frontend frameworks :: Electron, Tauri.
+- Networks and security :: OpenSSH, OpenVPN, WireGuard, Tailscale, Cloudflare.
 - Linux distros :: Fedora, Debian, Ubuntu, CentOS, Kali.
 
 ## My approach
