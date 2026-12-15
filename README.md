@@ -1,6 +1,6 @@
 # Hi there, I'm Giacomo 👋
 
-I'm a software developer focused on cybersecurity, especially application protection and authentication. Privacy is central to my work, and I like private communication and self-hosting. I mostly work in Java.
+I'm a software developer focused on cybersecurity, especially application protection and DRM management. Privacy is central to my work, and I like private communication and self-hosting. I mostly work in Java.
 I'm very bad at designing frontends for what I develop, even though I like developing everything on my own instead of using pre-made templates or programs which handle that part of the software, so I mostly keep everything simple and prefer function over form.
 
 ## Focus and interests
