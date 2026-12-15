@@ -6,7 +6,7 @@ I'm a software developer focused on cybersecurity, especially application protec
 
 - **Cybersecurity & App Protection**: Obfuscation, low-level analysis, integrity verification, user management.
 - **Privacy & Decentralization**: Matrix, UnifiedPush, open protocols, and self-hosted services.
-- **Software Engineering**: Java, Flutter, and C++/Qt.
+- **Software Engineering**: Java, Tauri, and C++/Qt.
 - **Backend & API Development**: Web APIs and server-side application logic.
 - **Legacy Tech & Modding**: Firmware, compatibility fixes, and reverse engineering on older devices.
 - **Infrastructure**: Linux systems, CI/CD, and network configuration.
@@ -16,7 +16,7 @@ I'm a software developer focused on cybersecurity, especially application protec
 - **Languages**: Java, Python, Bash, C++
 - **Backend**: Java and Node.js
 - **Databases**: SQL (MySQL, SQLite) and NoSQL (MongoDB, Redis)
-- **Frameworks/Tools**: Flutter, JavaFX, Qt, ASM
+- **Frameworks/Tools**: Tauri, JavaFX, Qt, ASM
 - **Systems**: Linux, Android, QNX
 - **Areas**: Reverse Engineering, Minecraft Plugin Development, Self-Hosting, API Integration
 
