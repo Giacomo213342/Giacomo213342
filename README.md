@@ -1,7 +1,7 @@
 # Hi there, I'm Giacomo 👋
 
 I'm a software engineer focused on cybersecurity, especially application protection and DRM management. Privacy is very important to me, and I like open protocols and self-hosting. I mostly work in Java.
-I'm very bad at designing frontends for what I develop, even though I like developing everything on my own instead of using pre-made templates or programs which handle that part of the software, so I mostly keep everything simple and prefer function over form.
+I'm pretty bad at designing frontends for what I develop, even though I like developing everything on my own instead of using pre-made templates or programs which handle that part of the software, so I mostly keep everything simple and prefer function over form, that's why I've always worked alongside frontend developers to make the final result good for production environments.
 
 ## Focus and interests
 
