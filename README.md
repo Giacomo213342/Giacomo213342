@@ -36,5 +36,5 @@ I worked as a sysadmin and backend developer in serveral projects, mostly in the
 - Various Minecraft servers (2021-now) :: Server administration, plugin development and management.
 - Smog Client (2023-2025) :: DRM development and integration, obfuscation management.
 - Various L7 Anti-DDoS protection software for Minecraft servers (2024-2025) :: Research, development and integration.
-- Freelancing (2022-now) :: Various 
+- Freelancing (2022-now) :: Various.
 - Synix Development (2025-now) :: Backend development, DRM development, plugin development, system administration, obfuscator development.
