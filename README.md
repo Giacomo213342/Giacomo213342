@@ -24,7 +24,7 @@ I'm very bad at designing frontends for what I develop, even though I like devel
 - Java development tools :: Maven, Gradle, GraalVM.
 - Frontend frameworks :: Electron, Tauri.
 - Networks and security :: OpenSSH, OpenVPN, WireGuard, Tailscale, Cloudflare.
-- Linux distros :: Fedora, Debian, Ubuntu, CentOS, Kali.
+- Linux distros :: Fedora, Debian, Ubuntu.
 
 ## My approach
 
