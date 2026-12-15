@@ -2,7 +2,7 @@
 
 I'm a software developer focused on cybersecurity, especially application protection and authentication. Privacy is also central to my work, particularly in private communication and self-hosted services. I mostly work in Java and still enjoy working with older devices.
 
-## 🛡️ Focus & Interests
+## Focus & Interests
 
 - **Cybersecurity & App Protection**: Obfuscation, low-level analysis, integrity verification, user management.
 - **Privacy & Decentralization**: Matrix, UnifiedPush, open protocols, and self-hosted services.
@@ -11,7 +11,7 @@ I'm a software developer focused on cybersecurity, especially application protec
 - **Legacy Tech & Modding**: Firmware, compatibility fixes, and reverse engineering on older devices.
 - **Infrastructure**: Linux systems, CI/CD, and network configuration.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Languages**: Java, Python, Bash, C++
 - **Backend**: Java and Node.js
@@ -20,6 +20,6 @@ I'm a software developer focused on cybersecurity, especially application protec
 - **Systems**: Linux, Android, QNX
 - **Areas**: Reverse Engineering, Minecraft Plugin Development, Self-Hosting, API Integration
 
-## 🎯 My Approach
+## My Approach
 
 I take time to understand a problem before changing code, then verify the fix in the environment it needs to support. When personal data is involved, I pay attention to what the software collects and who can access it.
