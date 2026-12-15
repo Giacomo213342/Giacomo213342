@@ -28,7 +28,7 @@ I'm very bad at designing frontends for what I develop, even though I like devel
 
 ## My approach
 
-I take my time understanding problems before patching them in the code. When there is personal data involved, I pay most of my attention to what the software collects and who has access to it.
+I take my time understanding problems before patching them. When there is personal data involved, I pay most of my attention to what the software collects and who has access to it.
 
 ## Current and past projects
 
