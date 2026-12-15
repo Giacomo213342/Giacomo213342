@@ -1,23 +1,21 @@
 # Hi there, I'm Giacomo 👋
 
-I'm a software developer focused on cybersecurity, especially application protection and authentication. Privacy is also central to my work, particularly in private communication and self-hosted services. I mostly work in Java and still enjoy working with older devices.
+I'm a software developer focused on cybersecurity, especially application protection and authentication. Privacy is central to my work, and I like private communication and self-hosting. I mostly work in Java.
 I'm very bad at designing frontends for what I develop, even though I like developing everything on my own instead of using pre-made templates or programs which handle that part of the software, so I mostly keep everything simple and prefer function over form.
 
 ## Focus and interests
 
 - Cybersecurity and app protection :: Obfuscation, low-level analysis, integrity verification, user management.
 - Privacy and decentralization :: Matrix, UnifiedPush, open protocols, and self-hosted services.
-- Software engineering :: Java, Tauri, and C++/Qt.
-- Backend and API development :: Web APIs and server-side application logic.
-- Legacy tech and modding :: Firmware, compatibility fixes, and reverse engineering on older devices.
-- Infrastructure :: Linux systems, CI/CD, and network configuration.
+- Software engineering :: Java, Tauri, and C++.
+- Backend development :: APIs and server-side logic.
+- Legacy tech and modding :: Firmware and reverse engineering on outdated devices.
 
 ## Tech stack
 
 - Languages :: Java, Python, Bash, C++
 - Backend :: Java and Node.js
 - Databases :: SQL (MySQL, SQLite) and NoSQL (MongoDB, Redis)
-- Frameworks/Tools :: Tauri, JavaFX, Qt, ASM
 - Systems :: Linux, Android, QNX
 - Areas :: Reverse Engineering, Minecraft Plugin Development, Self-Hosting, API Integration
 
@@ -31,7 +29,7 @@ I'm very bad at designing frontends for what I develop, even though I like devel
 
 ## My approach
 
-I take time to understand a problem before patching the code, then verify the fix in the environment it needs to support. When personal data is involved, I pay attention to what the software collects and who can access it.
+I take my time understanding problems before patching them in the code, then carefully verify the fix. When personal data is involved, I pay most of my attention to what the software collects and who can access it.
 
 ## Current and past projects
 
