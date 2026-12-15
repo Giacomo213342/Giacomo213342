@@ -28,7 +28,6 @@ I'm very bad at designing frontends for what I develop, even though I like devel
 - Server management panels :: Pterodactyl, Pufferfish
 - Java development tools :: Maven, Gradle
 - Linux distros :: Fedora, Debian, Ubuntu, CentOS, Kali
-- 
 
 ## My approach
 
