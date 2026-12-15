@@ -1,40 +1,40 @@
 # Hi there, I'm Giacomo 👋
 
-I'm a software developer focused on cybersecurity, especially application protection and DRM management. Privacy is central to my work, and I like private communication and self-hosting. I mostly work in Java.
+I'm a software engineer focused on cybersecurity, especially application protection and DRM management. Privacy is very important to me, and I like open protocols and self-hosting. I mostly work in Java.
 I'm very bad at designing frontends for what I develop, even though I like developing everything on my own instead of using pre-made templates or programs which handle that part of the software, so I mostly keep everything simple and prefer function over form.
 
 ## Focus and interests
 
-- Cybersecurity and app protection :: Obfuscation, low-level analysis, integrity verification, user management.
-- Privacy and decentralization :: Matrix, UnifiedPush, open protocols, and self-hosted services.
-- Software engineering :: Java, Tauri, and C++.
+- App protection :: Obfuscation, low-level analysis, integrity verification, user management.
 - Backend development :: APIs and server-side logic.
-- Legacy tech and modding :: Firmware and reverse engineering on outdated devices.
+- Legacy tech :: Modding and reverse engineering on old devices.
 
 ## Tech stack
 
-- Languages :: Java, Python, Bash, C++
-- Backend :: Java and Node.js
-- Databases :: SQL (MySQL, SQLite) and NoSQL (MongoDB, Redis)
-- Systems :: Linux, Android, QNX
-- Areas :: Reverse Engineering, Minecraft Plugin Development, Self-Hosting, API Integration
+- Languages :: Java, Python, Bash, C++.
+- Backend :: Java and Node.js.
+- Databases :: SQL (MySQL, SQLite) and NoSQL (MongoDB, Redis).
+- Systems :: Linux, Android, QNX.
+- Areas :: Reverse Engineering, Minecraft Plugin Development, Self-Hosting, API Integration.
 
 ## Software I'm familiar with
 
-- Billing software :: BoxBilling, WHMCS, Blesta
+- Billing software :: BoxBilling, WHMCS, Blesta.
 - Minecraft server software :: Spigot, Bukkit, Paper, Folia, etc.
-- Server management panels :: Pterodactyl, Pufferfish
-- Java development tools :: Maven, Gradle
-- Linux distros :: Fedora, Debian, Ubuntu, CentOS, Kali
+- Server management panels :: Pterodactyl, Pufferfish.
+- Java development tools :: Maven, Gradle.
+- Frontend frameworks :: Electron, Tauri.
+- Linux distros :: Fedora, Debian, Ubuntu, CentOS, Kali.
 
 ## My approach
 
-I take my time understanding problems before patching them in the code, then carefully verify the fix. When personal data is involved, I pay most of my attention to what the software collects and who can access it.
+I take my time understanding problems before patching them in the code. When there is personal data involved, I pay most of my attention to what the software collects and who has access to it.
 
 ## Current and past projects
 
 I worked as a sysadmin and backend developer in serveral projects, mostly in the Minecraft area.
-- Various Minecraft servers (2021-now) :: Server administration, plugin development and management
-- Smog Client (2023-2025) :: DRM development and integration, obfuscation management
-- Various L7 Anti-DDoS protection software for Minecraft servers (2024-2025) :: Research, development and integration
-- Synix Development (2025-now) :: Backend development, DRM development, plugin development, system administration, obfuscator development
+- Various Minecraft servers (2021-now) :: Server administration, plugin development and management.
+- Smog Client (2023-2025) :: DRM development and integration, obfuscation management.
+- Various L7 Anti-DDoS protection software for Minecraft servers (2024-2025) :: Research, development and integration.
+- Freelancing (2022-now) :: Various 
+- Synix Development (2025-now) :: Backend development, DRM development, plugin development, system administration, obfuscator development.
